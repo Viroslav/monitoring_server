@@ -10,6 +10,16 @@ It includes:
 - `cAdvisor` for Docker container metrics
 - `dcgm-exporter` for NVIDIA GPU metrics
 
+Quick start:
+
+```bash
+make init
+make config
+make pull
+make up
+make ps
+```
+
 See the full beginner-friendly guide here:
 
 - [outputs/monitoring-notes.md](/Users/nikolayivanov/Documents/Codex/2026-06-11/gpu-sudo-prometheus-grafana-cpu-gpu/outputs/monitoring-notes.md)

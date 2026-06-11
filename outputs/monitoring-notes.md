@@ -112,11 +112,11 @@ graph LR
 
 ## 4. Files in this project
 
-- [docker-compose.yml](/Users/nikolayivanov/Documents/Codex/2026-06-11/gpu-sudo-prometheus-grafana-cpu-gpu/docker-compose.yml)
-- [prometheus/prometheus.yml](/Users/nikolayivanov/Documents/Codex/2026-06-11/gpu-sudo-prometheus-grafana-cpu-gpu/prometheus/prometheus.yml)
-- [grafana/provisioning/datasources/prometheus.yml](/Users/nikolayivanov/Documents/Codex/2026-06-11/gpu-sudo-prometheus-grafana-cpu-gpu/grafana/provisioning/datasources/prometheus.yml)
-- [grafana/provisioning/dashboards/dashboards.yml](/Users/nikolayivanov/Documents/Codex/2026-06-11/gpu-sudo-prometheus-grafana-cpu-gpu/grafana/provisioning/dashboards/dashboards.yml)
-- [.env.example](/Users/nikolayivanov/Documents/Codex/2026-06-11/gpu-sudo-prometheus-grafana-cpu-gpu/.env.example)
+- [docker-compose.yml](docker-compose.yml)
+- [prometheus/prometheus.yml](prometheus/prometheus.yml)
+- [grafana/provisioning/datasources/prometheus.yml](grafana/provisioning/datasources/prometheus.yml)
+- [grafana/provisioning/dashboards/dashboards.yml](grafana/provisioning/dashboards/dashboards.yml)
+- [.env.example](.env.example)
 
 ## 5. What each service exposes
 
